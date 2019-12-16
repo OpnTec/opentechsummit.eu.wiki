@@ -1,0 +1,1 @@
+[OpenTechSummit Europe](https://opentechsummit.eu) | [OpnTec](https://opntec.com)
